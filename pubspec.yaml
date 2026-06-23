@@ -1,0 +1,24 @@
+name: fishing_pro
+description: 스마트 조업 도우미 - 한국 어업인을 위한 주간 조업 타이밍 분석 앱
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: 2.5.3
+  provider: 6.1.5+1
+  intl: 0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/

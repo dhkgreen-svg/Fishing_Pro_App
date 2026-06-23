@@ -1,0 +1,35 @@
+{
+    "name": "스마트 조업 도우미",
+    "short_name": "조업 도우미",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0A1628",
+    "theme_color": "#0A1628",
+    "description": "기압·수온·달빛·구미보 수위 기반 주간 조업 타이밍 분석",
+    "orientation": "portrait",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
